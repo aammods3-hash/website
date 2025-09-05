@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome To Our Website!</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+    </style>
+</head>
+<body>
+    <header class="header">
+        <div class="logo-container">
+            <img src="https://l.top4top.io/p_3510sy93v0.jpg" alt="SMK Muhammadiyah 2 Kuningan" />
+            <h1>SMK Muhammadiyah 2 Kuningan</h1>
+        </div>
+        
+        <nav class="navbar">
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-link active">Beranda</a></li>
+                <li><a href="#jurusan" class="nav-link">Jurusan</a></li>
+                <li><a href="#siswa" class="nav-link">Daftar Siswa</a></li>
+                <li><a href="#gallery" class="nav-link">Galeri</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero-section">
+            <div class="hero-content">
+                <h2>Selamat Datang di</h2>
+                <h1>Kelas 10 TKJ X RPL</h1>
+                <p>Membangun masa depan bersama teknologi informasi dan jaringan komputer</p>
+                <button class="cta-button">Lihat Selengkapnya</button>
+            </div>
+            <div class="hero-image">
+                <img src="http://smkmuh2-kuningan.sch.id/storage/gambar-jurusan/PIEcRQmaOdfrLmFaHDqjSXs4NTOOqW0nzehNqI4C.jpg" alt="Siswa SMK sedang belajar jaringan komputer di laboratorium dengan peralatan teknologi modern" />
+            </div>
+        </section>
+
+        <section id="jurusan" class="jurusan-section">
+            <h2 class="section-title">Tentang Jurusan</h2>
+            <div class="jurusan-container">
+                <div class="jurusan-card">
+                    <div class="jurusan-icon">
+                        <img src="http://smkmuh2-kuningan.sch.id/storage/logo-jurusan/D083cxcG2udfPEIQFTijG2jVm5snzcwoYcJSfFLk.png" alt="Ikon jaringan komputer dengan simbol server dan node berwarna hijau" />
+                    </div>
+                    <h3>Teknik Komputer Jaringan</h3>
+                    <p>Pelajari instalasi jaringan, troubleshooting, dan administrasi sistem untuk menjadi ahli jaringan komputer.</p>
+                </div>
+                <div class="jurusan-card">
+                    <div class="jurusan-icon">
+                        <img src="http://smkmuh2-kuningan.sch.id/storage/logo-jurusan/CJw3jhF73MsYGWjs62sHPhrL8sShI4AbM5la87OD.png" alt="Ikon programming dengan simbol kurung kurawal berwarna biru" />
+                    </div>
+                    <h3>Rekayasa Perangkat Lunak</h3>
+                    <p>Belajar pemrograman, pengembangan aplikasi, dan manajemen basis data untuk menjadi programmer profesional.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="siswa" class="siswa-section">
+            <h2 class="section-title">Daftar Siswa</h2>
+            <div class="search-container">
+                <input type="text" id="searchInput" placeholder="Cari nama siswa...">
+            </div>
+            <div class="siswa-table-container">
+                <table class="siswa-table">
+                    <thead>
+                        <tr>
+                            <th>No</th>
+                            <th>Nama Lengkap</th>
+                            <th>Jurusan</th>
+                            <th>Kelas</th>
+                        </tr>
+                    </thead>
+                    <tbody id="siswaTableBody">
+                        <!-- Data siswa akan dimuat via JavaScript -->
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="gallery" class="gallery-section">
+            <h2 class="section-title">Galeri Kegiatan</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="foto1.jpg" alt="Siswa sedang praktikum merakit komputer di laboratorium" />
+                </div>
+                <div class="gallery-item">
+                    <img src="foto2.jpg" alt="Kegiatan belajar jaringan komputer dengan peralatan router dan kabel" />
+                </div>
+                <div class="gallery-item">
+                    <img src="foto3.jpg" alt="Presentasi project programming oleh siswa di depan kelas" />
+                </div>
+                <div class="gallery-item">
+                    <img src="foto4.jpg" alt="Kegiatan ekstrakurikuler robotika siswa SMK" />
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>Tentang Kami</h3>
+                <p>SMK Muhammadiyah 2 Kuningan adalah sekolah kejuruan berbasis teknologi informasi dan komunikasi yang berkomitmen menghasilkan lulusan kompeten.</p>
+            </div>
+            <div class="footer-section">
+                <h3>Kontak</h3>
+                <p>Alamat: Jl. Moertasiah Soepomo No.28</p>
+                <p>Npsn: 20212915</p>
+                <p>Telp: +62 821-1142-2258</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Aam Imanul Haq - SMK Muhammadiyah 2 Kuningan</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
